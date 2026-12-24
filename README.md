@@ -1,6 +1,6 @@
 # Reel Insights: TMDB Movie Analytics
 
-**Live App:** https://tmdb-movie-analytics-lz7jrnztez6nbwjhgsrjva.streamlit.app/  
+**Live App:** https://tmdb-movie-analytics-teumkomqbsqzik277svnyl.streamlit.app/
 **Repository:** https://github.com/SwedhaVijay/tmdb-movie-analytics
 
 ## Overview
