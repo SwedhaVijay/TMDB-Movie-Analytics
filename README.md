@@ -1,7 +1,7 @@
 # Reel Insights: TMDB Movie Analytics
 
 **Live App:** https://tmdb-movie-analytics-teumkomqbsqzik277svnyl.streamlit.app/
-**Repository:** https://github.com/SwedhaVijay/tmdb-movie-analytics
+**Repository:** https://github.com/SwedhaVijay/TMDB-Movie-Analytics
 
 ## Overview
 End-to-end movie analytics project combining data cleaning, SQLite querying, Pandas feature engineering, visualizations, and a multipage Streamlit dashboard over **2,503 movies** (`tmdb_movies.db`, ~3.45 MB).
